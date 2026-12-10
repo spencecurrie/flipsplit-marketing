@@ -54,7 +54,6 @@ const STOPS = [760000, 800000, 840000];
 const PLANS = [
   { pct: 0, label: 'All cash', tag: 'Simple & fast', price: 600000 },
   { pct: 50, label: 'Cash Plus 50%', tag: 'Best of both', price: 560000 },
-  { pct: 100, label: 'Cash Plus 100%', tag: 'Biggest return', price: 520000 },
 ];
 const INIT_STOP = 0;
 const INIT_SEL = 1;
@@ -220,7 +219,7 @@ const plans = PLANS.map((p, i) => {
           </div>
         </div>
       </div>
-      <div class="grid grid-cols-3 gap-4 mt-7 max-[700px]:grid-cols-1">
+      <div class="grid grid-cols-2 gap-4 mt-7 max-[700px]:grid-cols-1">
         {plans.map((p, i) => (
           <button
             type="button"
@@ -384,7 +383,6 @@ const plans = PLANS.map((p, i) => {
     const PLANS = [
       { pct: 0, price: 600000 },
       { pct: 50, price: 560000 },
-      { pct: 100, price: 520000 },
     ];
     const fmt = (n: number) => '$' + Math.round(n).toLocaleString('en-US');
     const at = (p: { pct: number; price: number }, r: number) => {
